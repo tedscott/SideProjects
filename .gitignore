@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.nc
+*.png
+*.png
+*.png
+*.eps
+*.pdf
+*.svg
+*.DS_Store
